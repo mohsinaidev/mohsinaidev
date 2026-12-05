@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="Software used to be limited by how fast you could type. Now it's limited by how clearly you can think.">
+  <defs>
+    <!-- Subtle tactile neon lime gradient matching #CCFF00 -->
+    <linearGradient id="limePillGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D5FF1F"/>
+      <stop offset="50%" stop-color="#CCFF00"/>
+      <stop offset="100%" stop-color="#BCEE00"/>
+    </linearGradient>
+
+    <!-- Diagonal multi-stop specular light sheen -->
+    <linearGradient id="specularSheen" x1="0%" y1="0%" x2="90%" y2="42%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#F7FFE0" stop-opacity="0.34"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft ambient neon glow behind the pill -->
+    <filter id="limeAura" x="-12%" y="-50%" width="124%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <!-- Subtle elevation shadow under the pill -->
+    <filter id="pillShadow" x="-6%" y="-24%" width="112%" height="170%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="4" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+
+    <clipPath id="pillClip">
+      <rect x="531" y="66" width="348" height="38" rx="11"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .quote-font {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.36px;
+    }
+    .quote-text {
+      fill: #FFFFFF;
+    }
+    @media (prefers-color-scheme: light) {
+      .quote-text {
+        fill: #141118;
+      }
+    }
+  </style>
+
+  <!-- Row 1 -->
+  <text x="600" y="44" text-anchor="middle" class="quote-font quote-text">
+    Software used to be limited by how fast you could type.
+  </text>
+
+  <!-- Row 2 Left -->
+  <text x="520" y="93" text-anchor="end" class="quote-font quote-text">
+    Now it's limited by
+  </text>
+
+  <!-- Breathing Ambient Neon Aura Behind Highlight Pill -->
+  <rect x="533" y="67" width="344" height="36" rx="11" fill="#CCFF00" filter="url(#limeAura)" opacity="0.16">
+    <animate attributeName="opacity"
+      values="0.14; 0.34; 0.16; 0.14"
+      keyTimes="0; 0.42; 0.72; 1"
+      calcMode="spline"
+      keySplines="0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1"
+      dur="4.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Row 2 Right Neon Lime Highlight Pill -->
+  <rect x="531" y="66" width="348" height="38" rx="11" fill="url(#limePillGrad)" filter="url(#pillShadow)"/>
+
+  <!-- Subtle Top Glass Rim Reflection -->
+  <rect x="532.2" y="67.2" width="345.6" height="35.6" rx="10.2" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.22">
+    <animate attributeName="stroke-opacity"
+      values="0.18; 0.62; 0.20; 0.18"
+      keyTimes="0; 0.40; 0.70; 1"
+      dur="4.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Diagonal Specular Light Sweep Across the Pill (100% Native SMIL) -->
+  <g clip-path="url(#pillClip)">
+    <polygon points="425,60 520,60 500,110 405,110" fill="url(#specularSheen)">
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0; 0 0; 490 0; 490 0"
+        keyTimes="0; 0.14; 0.56; 1"
+        calcMode="spline"
+        keySplines="0 0 1 1; 0.34 0.04 0.22 1; 0 0 1 1"
+        dur="4.6s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Pill Headline Text -->
+  <text x="705" y="93" text-anchor="middle" class="quote-font" fill="#141118">
+    how clearly you can think.
+  </text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" fill="none">
+  <defs>
+    <linearGradient id="sq_bg_linkedin" x1="4" y1="4" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3F096B"/>
+      <stop offset="52%" stop-color="#5E22BC"/>
+      <stop offset="100%" stop-color="#7530E3"/>
+    </linearGradient>
+    <linearGradient id="sq_rim_linkedin" x1="4" y1="4" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#CCFF00" stop-opacity="0.72"/>
+    </linearGradient>
+    <clipPath id="sq_clip_linkedin">
+      <rect x="4" y="4" width="48" height="48" rx="15"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes sq_shine_linkedin {
+      0% { transform: translateX(-56px); }
+      38%, 100% { transform: translateX(76px); }
+    }
+    .shine { animation: sq_shine_linkedin 4.2s ease-in-out 0.65s infinite; }
+  </style>
+  <a href="https://www.linkedin.com/in/mohsinaidev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+    <g clip-path="url(#sq_clip_linkedin)">
+      <rect x="4" y="4" width="48" height="48" rx="15" fill="url(#sq_bg_linkedin)"/>
+      <line x1="16" y1="5.2" x2="40" y2="5.2" stroke="#FFFFFF" stroke-width="1.2" opacity="0.32"/>
+      <g class="shine">
+        <polygon points="0,4 24,4 8,52 -16,52" fill="#FFFFFF" opacity="0.2"/>
+      </g>
+      <g transform="translate(28,28) scale(0.96)">
+        <rect x="-11.5" y="-11.5" width="23" height="23" rx="4.5" fill="none" stroke="#CCFF00" stroke-width="2.1"/>
+        <circle cx="-5.5" cy="-5.2" r="1.9" fill="#CCFF00"/>
+        <rect x="-7" y="-1.5" width="3" height="8.8" rx="0.8" fill="#CCFF00"/>
+        <path d="M-1.5,-1.5 H1.4 V0.2 C2.2,-1 3.5,-1.8 5.2,-1.8 C7.6,-1.8 8.8,-0.2 8.8,2.6 V7.3 H5.6 V3.2 C5.6,1.8 4.9,1 3.8,1 C2.6,1 1.7,1.8 1.7,3.2 V7.3 H-1.5 Z" fill="#FFFFFF"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="48" height="48" rx="15" fill="none" stroke="url(#sq_rim_linkedin)" stroke-width="1.6"/>
+  </a>
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.linkedin.com/in/mohsinaidev/">
-    <img alt="Muhammad Mohsin — Full-Stack & AI Software Engineer" src="./assets/profile/profile-header.png" width="100%">
+    <img alt="Muhammad Mohsin — Full-Stack & AI Software Engineer" src="./assets/profile/mohsinaidev-header.svg" width="100%">
   </a>
 </div>
 
@@ -74,13 +74,14 @@ I'm Muhammad Mohsin, a software engineer based in Lahore. At Folium AI, I build 
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h2 align="center"> 🔗 Connect With Me </h2>
-
 <p align="center">
-  <a href="mailto:mohsinmuhammad823@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/mohsinaidev/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/mohsinaidev/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://x.com/mohsinaidev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <img src="./assets/connect/connect-header.svg" alt="Connect With Me" height="60" />
+</p>
+<p align="center">
+  <a href="mailto:mohsinmuhammad823@gmail.com" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/connect-email.svg" alt="Email" height="76" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mohsinaidev/" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/connect-linkedin.svg" alt="LinkedIn" height="76" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/mohsinaidev/" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/connect-instagram.svg" alt="Instagram" height="76" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/mohsinaidev" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/connect-x.svg" alt="X" height="76" /></a>
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
@@ -95,5 +96,5 @@ I'm Muhammad Mohsin, a software engineer based in Lahore. At Folium AI, I build 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
 
 <div align="center">
-  <img alt="Software used to be limited by how fast you could type. Now it's limited by how clearly you can think." src="./assets/profile/quote-banner.png" width="100%">
+  <img alt="Software used to be limited by how fast you could type. Now it's limited by how clearly you can think." src="./assets/profile/quote-banner.svg" width="100%">
 </div>
