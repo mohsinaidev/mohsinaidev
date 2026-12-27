@@ -4,17 +4,6 @@
   </a>
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Volcann/Volcann/output/github-contribution-grid-snake-dark.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Volcann/Volcann/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3500&pause=800&center=true&vCenter=true&width=700&color=36BCF7&lines=Muhammad+Mohsin+%7C+Backend+Software+Engineer;Django+%7C+NestJS+%7C+PostgreSQL;Aevora+%2B+Utils+%7C+Celery-powered+tools;LangGraph+Workflows+%7C+React+Interfaces;Open+to+Backend+Engineering+Roles" alt="Typing SVG" />
@@ -101,9 +90,6 @@ Infrastructure & DevOps
 
 
 
-<div align="center">
-  <img alt="Software used to be limited by how fast you could type. Now it's limited by how clearly you can think." src="./assets/profile/quote-banner.png" width="100%">
-</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
@@ -128,15 +114,18 @@ Infrastructure & DevOps
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <div align="center">
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-3d-contrib/profile-night-green.svg" />
-    <img alt="3D Contribution Graph" src="./assets/profile-3d-contrib/profile-night-green.svg" />
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Volcann/Volcann/output/github-contribution-grid-snake-dark.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Volcann/Volcann/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+<div align="center">
+  <img alt="Software used to be limited by how fast you could type. Now it's limited by how clearly you can think." src="./assets/profile/quote-banner.png" width="100%">
+</div>
