@@ -100,12 +100,10 @@ Infrastructure & DevOps
 <h2 align="center"> 🔗 Connect With Me </h2>
 
 <p align="center">
-  <a href="mailto:mohsinmuhammad823@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mohsinmuhammad823-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohsinaidev/">
-    <img src="https://img.shields.io/badge/LinkedIn-Muhammad_Mohsin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <a href="mailto:mohsinmuhammad823@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mohsinaidev/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/mohsinaidev/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://x.com/mohsinaidev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
