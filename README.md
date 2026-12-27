@@ -4,25 +4,6 @@
   </a>
 </div>
 
-<p align="right">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=800&center=true&vCenter=true&width=850&height=65&color=36BCF7&lines=Muhammad+Mohsin+%7C+Full-Stack+Software+Engineer;React+%7C+Django+%7C+NestJS+%7C+PostgreSQL;Aevora+%2B+Utils+%7C+Celery-powered+tools;LangGraph+Workflows+%7C+End-to-End+AI+Systems;Open+to+Full-Stack+Engineering+Roles" alt="Typing SVG" />
-  </a>
-</p>
-
-
-<p align="center">
-  <i>Associate Software Engineer at Folium AI, building backend services and useful developer tools.</i>
-  <br>
-  <i>Working across Django, NestJS, PostgreSQL, Redis, Celery, and React/Next.js.</i>
-</p>
-
-<p align="center">
-  <img src="https://api.visitorbadge.io/api/visitors?path=https://github.com/mohsinaidev&label=VISITORS&labelColor=%23000&countColor=%230A0209" alt="Visitor Badge"/>
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
 ## About Me
 
 I'm Muhammad Mohsin, a software engineer based in Lahore. At Folium AI, I build backend features for client products and contribute to React/Next.js interfaces for an internal platform. I also build tools that make engineering workflows easier to run and maintain.
