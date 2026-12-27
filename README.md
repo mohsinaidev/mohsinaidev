@@ -4,11 +4,12 @@
   </a>
 </div>
 
-<p align="center">
+<p align="right">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3500&pause=800&center=true&vCenter=true&width=700&color=36BCF7&lines=Muhammad+Mohsin+%7C+Backend+Software+Engineer;Django+%7C+NestJS+%7C+PostgreSQL;Aevora+%2B+Utils+%7C+Celery-powered+tools;LangGraph+Workflows+%7C+React+Interfaces;Open+to+Backend+Engineering+Roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=800&center=true&vCenter=true&width=850&height=65&color=36BCF7&lines=Muhammad+Mohsin+%7C+Full-Stack+Software+Engineer;React+%7C+Django+%7C+NestJS+%7C+PostgreSQL;Aevora+%2B+Utils+%7C+Celery-powered+tools;LangGraph+Workflows+%7C+End-to-End+AI+Systems;Open+to+Full-Stack+Engineering+Roles" alt="Typing SVG" />
   </a>
 </p>
+
 
 <p align="center">
   <i>Associate Software Engineer at Folium AI, building backend services and useful developer tools.</i>
