@@ -1,3 +1,9 @@
+<div align="center">
+  <a href="https://www.linkedin.com/in/mohsinaidev/">
+    <img alt="Muhammad Mohsin — Full-Stack & AI Software Engineer" src="./assets/profile/profile-header.png" width="100%">
+  </a>
+</div>
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <div align="center">
@@ -94,6 +100,10 @@ Infrastructure & DevOps
 </p>
 
 
+
+<div align="center">
+  <img alt="Software used to be limited by how fast you could type. Now it's limited by how clearly you can think." src="./assets/profile/quote-banner.png" width="100%">
+</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
