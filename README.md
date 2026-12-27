@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.linkedin.com/in/mohsinaidev/">
-    <img alt="Muhammad Mohsin — Full-Stack & AI Software Engineer" src="./assets/profile/profile-header.png" width="100%">
+    <img alt="Muhammad Mohsin — Full-Stack & AI Software Engineer" src="./assets/profile/profile-header.gif" width="100%">
   </a>
 </div>
 
