@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" fill="none">
   <defs>
-    <linearGradient id="hLineL" x1="16" y1="54" x2="178" y2="54" gradientUnits="userSpaceOnUse">
+    <linearGradient id="hLineL" x1="46" y1="54" x2="204" y2="54" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#7530E3" stop-opacity="0"/>
       <stop offset="100%" stop-color="#7530E3" stop-opacity="0.9"/>
     </linearGradient>
-    <linearGradient id="hLineR" x1="722" y1="54" x2="884" y2="54" gradientUnits="userSpaceOnUse">
+    <linearGradient id="hLineR" x1="700" y1="54" x2="858" y2="54" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#7530E3" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#7530E3" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="hPillClip">
-      <rect x="444" y="18" width="256" height="72" rx="36"/>
+      <rect x="438" y="18" width="244" height="72" rx="36"/>
     </clipPath>
   </defs>
   <style>
-    @keyframes hShine { 0% { transform: translateX(-90px); } 36%, 100% { transform: translateX(360px); } }
+    @keyframes hShine { 0% { transform: translateX(-90px); } 36%, 100% { transform: translateX(350px); } }
     @keyframes hPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
     .h-shine { animation: hShine 4s ease-in-out infinite; }
     .h-pulse { animation: hPulse 2s ease-in-out infinite; }
   </style>
-  <line x1="16" y1="54" x2="178" y2="54" stroke="url(#hLineL)" stroke-width="2.4"/>
-  <circle cx="192" cy="54" r="5.5" fill="#CCFF00" class="h-pulse"/>
-  <text x="214" y="69" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="46" font-weight="900" letter-spacing="-1.2" fill="#FFFFFF">Connect</text>
+  <line x1="46" y1="54" x2="204" y2="54" stroke="url(#hLineL)" stroke-width="2.4"/>
+  <circle cx="222" cy="54" r="5.5" fill="#CCFF00" class="h-pulse"/>
+  <text x="422" y="69" text-anchor="end" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="46" font-weight="900" letter-spacing="-1.2" fill="#FFFFFF">Connect</text>
   <g clip-path="url(#hPillClip)">
-    <rect x="444" y="18" width="256" height="72" rx="36" fill="#CCFF00"/>
+    <rect x="438" y="18" width="244" height="72" rx="36" fill="#CCFF00"/>
     <g class="h-shine">
-      <polygon points="444,18 492,18 468,90 420,90" fill="#FFFFFF" opacity="0.45"/>
+      <polygon points="438,18 486,18 462,90 414,90" fill="#FFFFFF" opacity="0.45"/>
     </g>
-    <text x="572" y="69" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="44" font-weight="900" letter-spacing="-1" fill="#141118">With Me</text>
+    <text x="560" y="69" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="44" font-weight="900" letter-spacing="-1" fill="#141118">With Me</text>
   </g>
-  <line x1="722" y1="54" x2="884" y2="54" stroke="url(#hLineR)" stroke-width="2.4"/>
+  <line x1="700" y1="54" x2="858" y2="54" stroke="url(#hLineR)" stroke-width="2.4"/>
 </svg>
